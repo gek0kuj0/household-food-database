@@ -14,6 +14,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 |---|---|---|---|---|---|---|---|
 | Sainsbury's ginger nuts | per biscuit | 47 | ~0.5 | ~7.5 | ~1.5 | ~0.2 | Estimate (28 Nov 2026) |
 | Scrambled egg on toast (1 egg, 1 slice brown wholemeal, butter, milk, cheese gratings) | per serving | 215 | 11 | 16 | 12 | ~2.5 | Estimate (28 Nov 2026) |
+| Fried egg (1 medium, fried in a little oil) | per egg (~50g as served) | ~90 | ~6.5 | ~0.5 | ~7 | 0 | Estimate (30 Nov 2026) — generic egg values plus frying oil; per 100g ≈ 180 kcal. |
 | Sainsbury's Onion Rings (onion flavour maize snacks) | per 100g | 494 | 5.2 | 67.8 | 22.1 | 1.2 | Pack (29 Nov 2026) — 125g share bag; per 30g serving 148 kcal. Replaces the earlier per-19g-pack row (96 kcal); a 19g multipack bag is ~94 kcal. |
 | Cofresh Monkey Nuts, roasted | per 100g | 607 | 26.0 | 11.0 | 49.0 | 11.0 | Pack (29 Nov 2026) — 300g bag; per 28g serving 169 kcal, ~11 servings per bag. |
 | Sainsbury's Jumbo Cheese Puffs (cheese flavour maize snacks) | per 100g | 520 | 6.0 | 60.9 | 27.8 | 1.1 | Pack (29 Nov 2026) — 125g share bag; per 30g serving 156 kcal. |
