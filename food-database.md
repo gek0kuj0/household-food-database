@@ -57,8 +57,8 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Penguin Original (McVitie's) | per 100g | 520 | 5.3 | 62.8 | 27.0 | 2.5 | Pack (29 Nov 2026) — per bar 130 kcal, 14 bars per pack. |
 | Sainsbury's Milk Chocolate Chip Cookies (in-store bakery, 5-pack) | per 100g | 469 | 4.3 | 62.6 | 22.1 | — | Label via OpenFoodFacts (29 Nov 2026) — per cookie (42g) 197 kcal, 1.8g protein, 26.3g carbs, 9.3g fat; fibre not stated on the label. NOT the same as the Chunky Milk Chocolate Cookie (20g packet cookie) above. |
 | Heinz Cream of Tomato Soup | per 100g | 51 | 0.8 | 6.8 | 2.1 | 0.6 | Pack (29 Nov 2026) — 400g can, 2 servings; per ½ can (200g) 102 kcal. |
-| Walkers Nonsuch Treacle Toffees | per 100g | 470 | 1.9 | 72.1 | 19.2 | 0 | Walkers Nonsuch official site (29 Nov 2026) — per 40g serving (approx 5 pieces) 188 kcal, 7.7g fat, 28.8g carbs, 0.8g protein; so ~8g per toffee, ~38 kcal each. |
-| Walkers Nonsuch Salted Caramel Toffees | per 100g | 484 | 1.9 | 70.5 | 21.4 | 0 | Sainsbury's / Walkers Nonsuch listings (29 Nov 2026) — per 40g serving (approx 5 pieces) 193 kcal, 8.6g fat, 28.2g carbs, 0.8g protein; so ~8g per toffee, ~39 kcal each. Used for the "caramel" toffee on 29 Nov 2026 — confirm it was salted caramel, not plain caramel, if the pack is checked. |
+| Walkers Nonsuch Treacle Toffees | per 100g | 470 | 1.9 | 72.1 | 19.2 | 0 | Pack (30 Nov 2026) — per 40g serving (approx 5 pieces) 188 kcal, 7.7g fat, 28.8g carbs, 0.8g protein; so ~8g per toffee, ~38 kcal each. Pack values confirm the earlier website figures exactly. |
+| Walkers Nonsuch Salted Caramel Toffees | per 100g | 484 | 1.9 | 70.5 | 21.4 | 0 | Pack (30 Nov 2026) — per 40g serving (approx 5 pieces) 193 kcal, 8.6g fat, 28.2g carbs, 0.8g protein; so ~8g per toffee, ~39 kcal each. Pack values confirm the earlier listing figures exactly, and the pack confirms it is salted caramel, as logged on 29 Nov 2026. |
 
 ## Reference weights (do not eat these)
 
