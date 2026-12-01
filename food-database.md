@@ -63,6 +63,9 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Sainsbury's Unsmoked Streaky Bacon Rashers (grilled) | per 100g (grilled) | 365 | 27.5 | 1.0 | 27.7 | 0.6 | Pack (1 Dec 2026) — 300g pack, 14 rashers; per 2 rashers (grilled) 77 kcal, 5.8g protein, 5.8g fat; so ~39 kcal per rasher. Per-100g figures are for grilled bacon. |
 | Sainsbury's Fruity Oat & Sultana Cookies | per 100g | 495 | 6.0 | 58.0 | 25.7 | 5.0 | Pack (1 Dec 2026) — 200g pack; per cookie (20g) 99 kcal. |
 | Sainsbury's Potato Salad | per 100g | 130 | 1.1 | 13.7 | 7.6 | 1.4 | Pack (1 Dec 2026) — 300g pot; per ¼ pot (75g) 97 kcal. |
+| Sainsbury's Traditional Coleslaw | per 100g | 162 | 1.1 | 5.1 | 14.9 | 1.5 | Pack (1 Dec 2026) — 300g pot; per ¼ pot (75g) 121 kcal. Replaces the ~190 kcal/100g estimate used for the 30 Nov roast meal. |
+| Sainsbury's Wholegrain Malties | per 100g | 365 | 10.7 | 72.0 | 1.7 | 9.5 | Pack (1 Dec 2026) — wholewheat malted cereal; 750g box, serves 25; per 30g serving 110 kcal. |
+| Sainsbury's Taste the Difference All Butter Pains au Chocolat | per 100g | 442 | 7.4 | 44.5 | 25.4 | 2.9 | Pack (1 Dec 2026) — pack of 4; per pain au chocolat (~64g) 283 kcal. |
 
 ## Reference weights (do not eat these)
 
