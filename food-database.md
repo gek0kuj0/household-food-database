@@ -69,6 +69,11 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | M&M's Crispy | per 100g | 485 | 4.3 | 68 | 21 | — | Pack (1 Dec 2026) — 187g pouch; per portion (46.7g) 226 kcal; 4 portions per pack. Fibre not stated on the label. |
 | Sainsbury's Pitted Black Olives (drained) | per 100g (drained) | 133 | 1.3 | 2.5 | 12.6 | 2.4 | Pack (1 Dec 2026) — 800g jar, drained weight 370g; per 15g serving (drained) 20 kcal. Serves approx. 24. |
 | Sainsbury's Silverskin Onions in Vinegar (drained) | per 100g (drained) | 25 | ~0.2 | 4.7 | ~0.2 | 1.8 | Pack (1 Dec 2026) — 680g jar, drained weight 360g; per 50g serving (drained) 12 kcal. Serves approx. 7. Label lists fat and protein as <0.5g (trace); ~0.2g each used so the row reconciles with the label's 25 kcal. |
+| Heinz Smokey Bacon & Potato Soup | per 100g | 55 | 1.1 | 7.6 | 2.2 | 0.6 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 111 kcal. |
+| Heinz Pea & Ham Soup | per 100g | 64 | 3.3 | 9.9 | 0.9 | 1.1 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 127 kcal. |
+| Heinz Potato & Leek Soup | per 100g | 47 | 0.8 | 8.1 | 1.4 | 0.6 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 94 kcal. |
+| Heinz Broccoli & Stilton Soup | per 100g | 46 | 1.4 | 3.4 | 2.9 | 0.6 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 92 kcal. |
+| Heinz Spicy Parsnip Soup | per 100g | 37 | 0.7 | 5.9 | 1.4 | 1.3 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 74 kcal. Label's own figures are ~12% out by the Atwater check (37 kcal stated vs ~42 implied by the macros) — recorded as printed. |
 
 ## Reference weights (do not eat these)
 
