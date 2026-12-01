@@ -66,6 +66,9 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Sainsbury's Traditional Coleslaw | per 100g | 162 | 1.1 | 5.1 | 14.9 | 1.5 | Pack (1 Dec 2026) — 300g pot; per ¼ pot (75g) 121 kcal. Replaces the ~190 kcal/100g estimate used for the 30 Nov roast meal. |
 | Sainsbury's Wholegrain Malties | per 100g | 365 | 10.7 | 72.0 | 1.7 | 9.5 | Pack (1 Dec 2026) — wholewheat malted cereal; 750g box, serves 25; per 30g serving 110 kcal. |
 | Sainsbury's Taste the Difference All Butter Pains au Chocolat | per 100g | 442 | 7.4 | 44.5 | 25.4 | 2.9 | Pack (1 Dec 2026) — pack of 4; per pain au chocolat (~64g) 283 kcal. |
+| M&M's Crispy | per 100g | 485 | 4.3 | 68 | 21 | — | Pack (1 Dec 2026) — 187g pouch; per portion (46.7g) 226 kcal; 4 portions per pack. Fibre not stated on the label. |
+| Sainsbury's Pitted Black Olives (drained) | per 100g (drained) | 133 | 1.3 | 2.5 | 12.6 | 2.4 | Pack (1 Dec 2026) — 800g jar, drained weight 370g; per 15g serving (drained) 20 kcal. Serves approx. 24. |
+| Sainsbury's Silverskin Onions in Vinegar (drained) | per 100g (drained) | 25 | ~0.2 | 4.7 | ~0.2 | 1.8 | Pack (1 Dec 2026) — 680g jar, drained weight 360g; per 50g serving (drained) 12 kcal. Serves approx. 7. Label lists fat and protein as <0.5g (trace); ~0.2g each used so the row reconciles with the label's 25 kcal. |
 
 ## Reference weights (do not eat these)
 
