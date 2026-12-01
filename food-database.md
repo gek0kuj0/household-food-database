@@ -60,6 +60,9 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Heinz Cream of Tomato Soup | per 100g | 51 | 0.8 | 6.8 | 2.1 | 0.6 | Pack (29 Nov 2026) — 400g can, 2 servings; per ½ can (200g) 102 kcal. |
 | Walkers Nonsuch Treacle Toffees | per 100g | 470 | 1.9 | 72.1 | 19.2 | 0 | Pack (30 Nov 2026) — per 40g serving (approx 5 pieces) 188 kcal, 7.7g fat, 28.8g carbs, 0.8g protein; so ~8g per toffee, ~38 kcal each. Pack values confirm the earlier website figures exactly. |
 | Walkers Nonsuch Salted Caramel Toffees | per 100g | 484 | 1.9 | 70.5 | 21.4 | 0 | Pack (30 Nov 2026) — per 40g serving (approx 5 pieces) 193 kcal, 8.6g fat, 28.2g carbs, 0.8g protein; so ~8g per toffee, ~39 kcal each. Pack values confirm the earlier listing figures exactly, and the pack confirms it is salted caramel, as logged on 29 Nov 2026. |
+| Sainsbury's Unsmoked Streaky Bacon Rashers (grilled) | per 100g (grilled) | 365 | 27.5 | 1.0 | 27.7 | 0.6 | Pack (1 Dec 2026) — 300g pack, 14 rashers; per 2 rashers (grilled) 77 kcal, 5.8g protein, 5.8g fat; so ~39 kcal per rasher. Per-100g figures are for grilled bacon. |
+| Sainsbury's Fruity Oat & Sultana Cookies | per 100g | 495 | 6.0 | 58.0 | 25.7 | 5.0 | Pack (1 Dec 2026) — 200g pack; per cookie (20g) 99 kcal. |
+| Sainsbury's Potato Salad | per 100g | 130 | 1.1 | 13.7 | 7.6 | 1.4 | Pack (1 Dec 2026) — 300g pot; per ¼ pot (75g) 97 kcal. |
 
 ## Reference weights (do not eat these)
 
