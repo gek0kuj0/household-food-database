@@ -74,6 +74,8 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Heinz Potato & Leek Soup | per 100g | 47 | 0.8 | 8.1 | 1.4 | 0.6 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 94 kcal. |
 | Heinz Broccoli & Stilton Soup | per 100g | 46 | 1.4 | 3.4 | 2.9 | 0.6 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 92 kcal. |
 | Heinz Spicy Parsnip Soup | per 100g | 37 | 0.7 | 5.9 | 1.4 | 1.3 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 74 kcal. Label's own figures are ~12% out by the Atwater check (37 kcal stated vs ~42 implied by the macros) — recorded as printed. |
+| Sainsbury's Wheat Biscuits | per 100g | 355 | 10.1 | 70.0 | 1.5 | 10.5 | Pack (1 Dec 2026) — box of 24; per 2 biscuits (37.5g) 133 kcal. |
+| Cofresh Sweet Chilli Grills | per 100g | 494 | 2.2 | 69 | 22 | 2.9 | Pack (1 Dec 2026) — flavoured potato snack. |
 
 ## Reference weights (do not eat these)
 
