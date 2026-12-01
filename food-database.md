@@ -76,6 +76,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Heinz Spicy Parsnip Soup | per 100g | 37 | 0.7 | 5.9 | 1.4 | 1.3 | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 74 kcal. Label's own figures are ~12% out by the Atwater check (37 kcal stated vs ~42 implied by the macros) — recorded as printed. |
 | Sainsbury's Wheat Biscuits | per 100g | 355 | 10.1 | 70.0 | 1.5 | 10.5 | Pack (1 Dec 2026) — box of 24; per 2 biscuits (37.5g) 133 kcal. |
 | Cofresh Sweet Chilli Grills | per 100g | 494 | 2.2 | 69 | 22 | 2.9 | Pack (1 Dec 2026) — flavoured potato snack. |
+| Sainsbury's Fruit Juice Ice Cream Splits | per 100g | 102 | 1.5 | 16.5 | 3.2 | <0.5 | Sainsbury's website (1 Dec 2026) — per lolly (60g): ~61 kcal, 0.9g protein, 9.9g carbs, 1.9g fat. Flavours: strawberry 100, pineapple 101, blackcurrant 103 kcal/100g. |
 
 ## Reference weights (do not eat these)
 
