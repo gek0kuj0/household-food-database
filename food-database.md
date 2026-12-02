@@ -26,7 +26,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Sainsbury's roasted and salted peanuts | per 100g | 614 | 25.9 | 11.9 | 49.9 | ~8 | Pack (29 Nov 2026) — per 30g serving 184 kcal, 7.8g protein, 3.6g carbs, 15.0g fat |
 | Sainsbury's Stamford Street mature cheddar | per 100g | 416 | 25.4 | <0.5 | 34.9 | <0.5 | Pack (29 Nov 2026) — per 30g serving 125 kcal, 7.6g protein, <0.5g carbs, 10.5g fat. Zoe's pack photos 29 Nov 2026 confirm the same per-100g values; her pack lists fibre as <0.5g (Paul's row previously said 0). Zoe's pack is the authoritative version for this item. |
 | Sainsbury's chicken breast fillets, oven cooked | per 100g | 137 | 30.6 | <0.5 | 1.6 | 0 | Sainsbury's website (29 Nov 2026) |
-| Chicken breast, dehydrated, light Schwartz chilli seasoning (homemade) | per 100g dried | ~290 | ~55 | ~1.5 | ~6.5 | 0 | Air-dried chicken breast values, estimate (29 Nov 2026) — dehydration concentrates the raw chicken, so do NOT apply raw/cooked figures to the dried weight. Seasoning contribution negligible. |
+| Chicken breast, dehydrated, light Schwartz chilli seasoning (homemade) | per 100g dried | ~227 | ~51 | ~0.8 | ~2.6 | 0 | Measured 2 Dec 2026: 362g raw Sainsbury's chicken breast fillets → 164g dried (×2.21 concentration); derived from the Sainsbury's oven-cooked pack values (137 kcal/100g), seasoning contribution negligible. |
 | Half battered sausage and half portion of chips | per serving | 480 | 9 | 53 | 26 | ~4 | Estimate (28 Nov 2026) |
 | Rum (25ml = 1 unit) | per unit | 55 | 0 | 0 | 0 | 0 | Estimate (28 Nov 2026) |
 | Diet Coke | — | 0 | 0 | 0 | 0 | 0 | — |
