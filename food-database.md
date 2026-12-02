@@ -85,8 +85,8 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 - Meal plate: standard white plate, 25 cm diameter, empty weight 535g. (Paul)
 - Zoe's plates: her three plates (pale blue, pale mint green, peach-pink) each weigh ~90g. Subtract 90g from a plate + food total weight to get net food weight. (Zoe — do NOT use Paul's 535g plate weight for Zoe's plates.)
 - Soup bowl: white bowl, empty weight 216g. (Paul and Zoe — both use this same bowl for soup, so subtract 216g from a weighed bowl of soup for either of them.)
-- Drinks glass: Zoe's empty drinks glass, empty weight 326g. Subtract 326g from a weighed glass of drink to get the net drink weight. (Zoe — corrected 2 Dec 2026: the 317g figure recorded 1 Dec was Paul's own drinks glass, not Zoe's.)
-- Drinks glass: Paul's empty drinks glass (the bigger glass he uses for his drinks), empty weight 317g. Subtract 317g from a weighed glass of drink to get the net drink weight. (Paul — 1 Dec 2026.)
+- Drinks glass: Zoe's empty drinks glass, empty weight 326g. Subtract 326g from a weighed glass of drink to get the net drink weight. (Zoe — confirmed 2 Dec 2026, two readings 325–326g.)
+- Drinks glass: Paul's empty drinks glass (the bigger glass he uses for his drinks), empty weight 420g. Subtract 420g from a weighed glass of drink to get the net drink weight. (Paul — confirmed 2 Dec 2026; the 317g figure recorded 1 Dec was a different, unidentified glass.)
 
 ## How to add a new food
 
