@@ -78,7 +78,6 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Cofresh Sweet Chilli Grills | per 100g | 494 | 2.2 | 69 | 22 | 2.9 | Pack (1 Dec 2026) — flavoured potato snack. |
 | Sainsbury's Fruit Juice Ice Cream Splits | per 100g | 102 | 1.5 | 16.5 | 3.2 | <0.5 | Sainsbury's website (1 Dec 2026) — per lolly (60g): ~61 kcal, 0.9g protein, 9.9g carbs, 1.9g fat. Flavours: strawberry 100, pineapple 101, blackcurrant 103 kcal/100g. |
 | Tio Nico Tiramisu Liqueur Cream | per 100ml | 253 | — | — | — | — | Pack (1 Dec 2026) — Lidl, 70cl, 12% ABV. Per 25ml serving: 63 kcal, 0.3 UK units; 8.4 units per bottle. Label declares energy only — no protein/carbs/fat/fibre stated. Contains milk. |
-| Weetabix Original | per 100g | 362 | 11.1 | 68 | 2.2 | 10.6 | Standard pack figures (3 Dec 2026) — per 2 biscuits (37.5g) 136 kcal, 4.2g protein, 25.5g carbs, 0.8g fat, 4.0g fibre. |
 | Granulated sugar | per 100g | 400 | 0 | 100 | 0 | 0 | Standard figures (3 Dec 2026) — all carbohydrate. |
 
 ## Reference weights (do not eat these)
