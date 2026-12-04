@@ -79,6 +79,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Sainsbury's Fruit Juice Ice Cream Splits | per 100g | 102 | 1.5 | 16.5 | 3.2 | <0.5 | Sainsbury's website (1 Dec 2026) — per lolly (60g): ~61 kcal, 0.9g protein, 9.9g carbs, 1.9g fat. Flavours: strawberry 100, pineapple 101, blackcurrant 103 kcal/100g. |
 | Tio Nico Tiramisu Liqueur Cream | per 100ml | 253 | — | — | — | — | Pack (1 Dec 2026) — Lidl, 70cl, 12% ABV. Per 25ml serving: 63 kcal, 0.3 UK units; 8.4 units per bottle. Label declares energy only — no protein/carbs/fat/fibre stated. Contains milk. |
 | Granulated sugar | per 100g | 400 | 0 | 100 | 0 | 0 | Standard figures (3 Dec 2026) — all carbohydrate. |
+| Greggs sausage roll | per 100g | 337 | 8.8 | 23.3 | 23.3 | ~2 | Greggs' own figures via greggs.com listings (4 Dec 2026) — per roll (103g) 347 kcal, 9.1g protein, 24g carbs, 24g fat; fibre ~2g per 100g estimated (not published by Greggs). |
 
 ## Reference weights (do not eat these)
 
