@@ -20,7 +20,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Sainsbury's Jumbo Cheese Puffs (cheese flavour maize snacks) | per 100g | 520 | 6.0 | 60.9 | 27.8 | 1.1 | Unhealthy | Pack (29 Nov 2026) — 125g share bag; per 30g serving 156 kcal. |
 | Sainsbury's Hazelnut Chocolate Spread | per 100g | 550 | 5.7 | 54.0 | 34.0 | 2.8 | Unhealthy | Pack (29 Nov 2026) — 750g jar; per tablespoon (15g) 83 kcal. |
 | Marmite Yeast Extract | per 100g | 260 | 34 | 30 | <0.5 | 1.1 | Neutral | Unilever values via Tesco/Sainsbury's/Morrisons listings (29 Nov 2026) — the jar photos showed ingredients only, no nutrition table; confirm against the jar label if photographed. Per serving (8g, ~1 tsp) 21 kcal, 2.7g protein, 0.86g salt. Salt is 10.8g per 100g. |
-| Half jacket potato with butter, cheese and cottage cheese | per serving | 270 | 10 | 20 | 15 | ~3 | Healthy | Estimate (28 Nov 2026) |
+| Half jacket potato with butter, cheese and cottage cheese | per serving | 270 | 10 | 20 | 15 | ~3 | Neutral | Estimate (28 Nov 2026) |
 | Jam doughnut (Sainsbury's, in-store bakery) | each | 300 | 4 | 45 | 12 | ~1.5 | Unhealthy | Estimate (28 Nov 2026) — Paul's doughnut is Sainsbury's, not Tesco. 300 kcal is still a generic estimate; verify against Sainsbury's figures at the next shop. |
 | Grape Tree chilli rice crackers | per 100g | 555 | 3.6 | 60 | 33 | ~2 | Unhealthy | Nutracheck (28 Nov 2026); kcal corrected 30 Nov 2026 — was 139, the 25g-serving figure |
 | Sainsbury's roasted and salted peanuts | per 100g | 614 | 25.9 | 11.9 | 49.9 | ~8 | Healthy | Pack (29 Nov 2026) — per 30g serving 184 kcal, 7.8g protein, 3.6g carbs, 15.0g fat |
