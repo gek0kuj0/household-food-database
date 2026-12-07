@@ -27,6 +27,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Sainsbury's Stamford Street mature cheddar | per 100g | 416 | 25.4 | <0.5 | 34.9 | <0.5 | Neutral | Pack (29 Nov 2026) — per 30g serving 125 kcal, 7.6g protein, <0.5g carbs, 10.5g fat. Zoe's pack photos 29 Nov 2026 confirm the same per-100g values; her pack lists fibre as <0.5g (Paul's row previously said 0). Zoe's pack is the authoritative version for this item. |
 | Sainsbury's chicken breast fillets, oven cooked | per 100g | 137 | 30.6 | <0.5 | 1.6 | 0 | Healthy | Sainsbury's website (29 Nov 2026) |
 | Chicken breast, dehydrated, light Schwartz chilli seasoning (homemade) | per 100g dried | ~227 | ~51 | ~0.8 | ~2.6 | 0 | Healthy | Measured 2 Dec 2026: 362g raw Sainsbury's chicken breast fillets → 164g dried (×2.21 concentration); derived from the Sainsbury's oven-cooked pack values (137 kcal/100g), seasoning contribution negligible. |
+| Sainsbury's Taste the Difference Chicken Kiev | per 100g | 207 | 16.6 | 12.3 | 10.0 | 1.0 | Unhealthy | Pack (7 Dec 2026) — oven cooked; per kiev (~203g) 421 kcal, P 33.7g, C 25.0g, F 20.2g, fibre 2.0g. |
 | Half battered sausage and half portion of chips | per serving | 480 | 9 | 53 | 26 | ~4 | Unhealthy | Estimate (28 Nov 2026) |
 | Rum (25ml = 1 unit) | per unit | 55 | 0 | 0 | 0 | 0 | — | Estimate (28 Nov 2026) |
 | Diet Coke | — | 0 | 0 | 0 | 0 | 0 | Neutral | — |
