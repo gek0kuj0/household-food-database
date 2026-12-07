@@ -52,6 +52,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Jam donut (Tesco, 1, ~68g) | each | 207 | 3.94 | 32.6 | 6.39 | ~1.0 | Unhealthy | Tesco serving, 28 Nov 2026 — Zoe's file. Differs from the generic jam doughnut estimate above (300 kcal) — use the Tesco figure for Tesco donuts, the generic estimate only otherwise. |
 | Sainsbury's Rich Tea biscuits | per 100g | 458 | 7.3 | 76.3 | 13.3 | 1.7 | Unhealthy | Pack (29 Nov 2026) — 200g pack; per biscuit 35 kcal, serves approx. 25. |
 | Jacob's Cheddars Original | per 100g | 533 | 10.6 | 46.8 | 33.0 | 2.8 | Unhealthy | Pack (29 Nov 2026) — per biscuit 20 kcal, ~39 biscuits per pack. |
+| Jacob's Original Cream Crackers | per 100g | 439 | 10.0 | 67.7 | 13.6 | 3.0 | Unhealthy | Pack (7 Dec 2026) — per cracker (8g) 35 kcal; 200g pack, 25 crackers. |
 | Sainsbury's Ginger Snaps | per 100g | 444 | 5.7 | 75.1 | 13.4 | 2.1 | Unhealthy | Pack (29 Nov 2026) — 300g pack; per biscuit 45 kcal, serves approx. 30. NOT the same as the ginger nuts (47 kcal each) — a different biscuit. Carbohydrate figure partly obscured by a crease on the pack; 75.1g confirmed by the per-biscuit figure (7.5g × 10g biscuit). |
 | Sainsbury's Custard Creams | per 100g | 474 | 5.5 | 68.8 | 19.0 | 3.0 | Unhealthy | Pack (29 Nov 2026) — 200g pack; per biscuit 59 kcal, serves approx. 16. |
 | KitKat 2-finger (Nestlé) | per 100g | 502 | 5.6 | 58.6 | 25.8 | 5.5 | Unhealthy | Pack (29 Nov 2026) — per bar 104 kcal, 8 bars per pack. |
