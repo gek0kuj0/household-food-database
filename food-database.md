@@ -74,6 +74,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | COOK Sticky Toffee Apple Crumble | per 100g | 314 | 2.5 | 40.3 | 15.5 | — | Unhealthy | Pack (7 Dec 2026) — per portion (205g) 644 kcal, P 5.1g, C 82.6g, F 31.8g; serves 2, 410g. Fibre not stated on the label. |
 | Sainsbury's Pitted Black Olives (drained) | per 100g (drained) | 133 | 1.3 | 2.5 | 12.6 | 2.4 | Healthy | Pack (1 Dec 2026) — 800g jar, drained weight 370g; per 15g serving (drained) 20 kcal. Serves approx. 24. |
 | Sainsbury's Silverskin Onions in Vinegar (drained) | per 100g (drained) | 25 | ~0.2 | 4.7 | ~0.2 | 1.8 | Healthy | Pack (1 Dec 2026) — 680g jar, drained weight 360g; per 50g serving (drained) 12 kcal. Serves approx. 7. Label lists fat and protein as <0.5g (trace); ~0.2g each used so the row reconciles with the label's 25 kcal. |
+| Sainsbury's Salt & Vinegar Crisps | per 100g | 528 | 6.0 | 54.0 | 31.3 | 3.2 | Unhealthy | Pack (8 Dec 2026) — 25g pack; per pack 132 kcal, P 1.5g, C 13.5g, F 7.8g, fibre 0.8g. |
 | Heinz Smokey Bacon & Potato Soup | per 100g | 55 | 1.1 | 7.6 | 2.2 | 0.6 | Healthy | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 111 kcal. |
 | Heinz Pea & Ham Soup | per 100g | 64 | 3.3 | 9.9 | 0.9 | 1.1 | Healthy | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 127 kcal. |
 | Heinz Potato & Leek Soup | per 100g | 47 | 0.8 | 8.1 | 1.4 | 0.6 | Healthy | Pack (1 Dec 2026) — 400g can, 2 servings; per ½ can (200g) 94 kcal. |
