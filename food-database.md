@@ -87,6 +87,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Granulated sugar | per 100g | 400 | 0 | 100 | 0 | 0 | Neutral | Standard figures (3 Dec 2026) — all carbohydrate. |
 | Greggs sausage roll | per 100g | 337 | 8.8 | 23.3 | 23.3 | ~2 | Unhealthy | Greggs' own figures via greggs.com listings (4 Dec 2026) — per roll (103g) 347 kcal, 9.1g protein, 24g carbs, 24g fat; fibre ~2g per 100g estimated (not published by Greggs). |
 | Greggs Milk Chocolate Caramel Shortbreads | per 100g | 470 | 6.0 | 58 | 24 | — | Unhealthy | Pack (5 Dec 2026) — 4 pack. Per 100g: Energy 1969kJ 470kcal, Fat 24g (saturates 12g), Carbohydrate 58g (sugars 43g), Protein 6.0g. Fibre not stated on the label. |
+| Lotus Biscoff Smooth spread | per 100g | 584 | 2.9 | 57.0 | 38.1 | 0.8 | Unhealthy | Pack (10 Dec 2026) — 720g jar. Per 100g: Energy 2435kJ 584kcal, Fat 38.1g (saturates 7.6g), Carbohydrate 57.0g (sugars 36.8g), Fibre 0.8g, Protein 2.9g, Salt 0.54g. |
 
 ## Reference weights (do not eat these)
 
