@@ -89,6 +89,8 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Greggs Milk Chocolate Caramel Shortbreads | per 100g | 470 | 6.0 | 58 | 24 | — | Unhealthy | Pack (5 Dec 2026) — 4 pack. Per 100g: Energy 1969kJ 470kcal, Fat 24g (saturates 12g), Carbohydrate 58g (sugars 43g), Protein 6.0g. Fibre not stated on the label. |
 | Lotus Biscoff Smooth spread | per 100g | 584 | 2.9 | 57.0 | 38.1 | 0.8 | Unhealthy | Pack (10 Dec 2026) — 720g jar. Per 100g: Energy 2435kJ 584kcal, Fat 38.1g (saturates 7.6g), Carbohydrate 57.0g (sugars 36.8g), Fibre 0.8g, Protein 2.9g, Salt 0.54g. |
 
+| Sainsbury's Pineapple Juice (200ml carton) | per 100ml | 50 | 0.25 | 11.4 | <0.5 | <0.5 | Unhealthy | Pack photos (12 Dec 2026) — 200ml carton, from concentrate. Per carton: 100 kcal, protein 0.5g, carbohydrate 22.8g (sugars 21.4g), fat <0.5g, fibre <0.5g, salt 0.13g. |
+
 ## Reference weights (do not eat these)
 
 - Snack bowl: small round brown bowl, internal diameter 10 cm, empty weight 157g. (Paul)
