@@ -91,6 +91,11 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Lotus Biscoff Smooth spread | per 100g | 584 | 2.9 | 57.0 | 38.1 | 0.8 | Unhealthy | Pack (10 Dec 2026) — 720g jar. Per 100g: Energy 2435kJ 584kcal, Fat 38.1g (saturates 7.6g), Carbohydrate 57.0g (sugars 36.8g), Fibre 0.8g, Protein 2.9g, Salt 0.54g. |
 
 | Sainsbury's Pineapple Juice (200ml carton) | per 100ml | 50 | 0.25 | 11.4 | <0.5 | <0.5 | Unhealthy | Pack photos (12 Dec 2026) — 200ml carton, from concentrate. Per carton: 100 kcal, protein 0.5g, carbohydrate 22.8g (sugars 21.4g), fat <0.5g, fibre <0.5g, salt 0.13g. |
+| Sainsbury's Dark Chocolate Digestives | per 100g | 494 | 6.7 | 63.4 | 23.0 | 3.2 | Unhealthy | Pack photos (13 Dec 2026) — 300g pack, approx. 18 biscuits; per biscuit (~16.7g) 79 kcal, P 1.1g, C 10.1g, F 3.7g, fibre 0.5g. |
+| Sainsbury's Milk Chocolate Digestives | per 100g | 489 | 6.5 | 63.8 | 22.2 | 3.9 | Unhealthy | Pack photos (13 Dec 2026) — 300g pack, approx. 18 biscuits; per biscuit (~16.7g) 78 kcal, P 1.0g, C 10.2g, F 3.6g, fibre 0.6g. |
+| Walkers Nonsuch Mint Toffees | per 100g | 465 | 2.0 | 75.1 | 17.3 | — | Unhealthy | Pack photos (13 Dec 2026) — per 40g serving (approx. 5 pieces) 186 kcal, P 0.8g, C 30.0g, F 6.9g; so ~8g per toffee, ~37 kcal each. Fibre not stated on the label. |
+| Walkers Nonsuch Double Dipped Chocolate Toffees | per 100g | 524 | 3.5 | 67.6 | 26.3 | — | Unhealthy | Pack photos (13 Dec 2026) — per 35g serving (approx. 4 pieces) 185 kcal, P 1.2g, C 23.8g, F 9.3g; so ~8.8g per toffee, ~46 kcal each. Fibre not stated on the label. |
+| Walkers Nonsuch Banana Split Éclairs | per 100g | 509 | 2.6 | 71.9 | 23.2 | — | Unhealthy | Pack photos (13 Dec 2026) — toffee with a white chocolate centre; per 40g serving (approx. 5 pieces) 203 kcal, P 1.1g, C 28.8g, F 9.3g; so ~8g per éclair, ~41 kcal each. Fibre not stated on the label. |
 
 ## Reference weights (do not eat these)
 
