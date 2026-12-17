@@ -97,6 +97,11 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Walkers Nonsuch Double Dipped Chocolate Toffees | per 100g | 524 | 3.5 | 67.6 | 26.3 | — | Unhealthy | Pack photos (13 Dec 2026) — per 35g serving (approx. 4 pieces) 185 kcal, P 1.2g, C 23.8g, F 9.3g; so ~8.8g per toffee, ~46 kcal each. Fibre not stated on the label. |
 | Walkers Nonsuch Banana Split Éclairs | per 100g | 509 | 2.6 | 71.9 | 23.2 | — | Unhealthy | Pack photos (13 Dec 2026) — toffee with a white chocolate centre; per 40g serving (approx. 5 pieces) 203 kcal, P 1.1g, C 28.8g, F 9.3g; so ~8g per éclair, ~41 kcal each. Fibre not stated on the label. |
 
+| Alterego Rich & Creamy Cottage Cheese (Original) | per 100g | 103 | 10.0 | 3.6 | 6.0 | 0 | Healthy | Pack photos (17 Dec 2026) — 450g pot, 45g protein per pot. Per 100g: Energy 431kJ/103kcal, Fat 6.0g (saturates 5.1g), Carbohydrate 3.6g (sugars 3.6g), Fibre 0g, Protein 10.0g, Salt 0.7g. |
+| Dole Pitted Prunes in Juice | per 100g | 108 | 1.0 | 27.0 | 0 | 2.3 | Healthy | Pack photos (17 Dec 2026) — 665g jar, drained weight 375g, no added sugar. Per 100g: Energy 460kJ/108kcal, Fat 0g (saturates 0g), Carbohydrate 27g (sugars 16g), Fibre 2.3g, Protein 1g. |
+| Sainsbury's Taste the Difference Red Seedless Grapes | per 100g | 67 | 0.6 | 15.3 | 0.1 | 1.3 | Healthy | Pack photo (17 Dec 2026) — 500g pack, no nutrition panel on pack; kcal/protein/fat/fibre from UK CoFID red grapes, carbohydrate adjusted to 15.3g (Sainsbury's seedless-grape listings) so the row reconciles. Per 80g serving ~54 kcal. |
+| Sainsbury's Taste the Difference Easy Peelers (Clementine) | per 100g | 44 | 0.9 | 9.1 | <0.5 | 1.2 | Healthy | Pack photos (17 Dec 2026) — 600g net, Clemenules. Per 100g: Energy 187kJ/44kcal, Fat <0.5g (saturates <0.1g), Carbohydrate 9.1g (sugars 9.1g), Fibre 1.2g, Protein 0.9g, Salt <0.01g. |
+
 ## Reference weights (do not eat these)
 
 - Snack bowl: small round brown bowl, internal diameter 10 cm, empty weight 157g. (Paul)
