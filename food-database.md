@@ -104,6 +104,7 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Grape Tree Roasted Salted Pistachios | per 100g kernels | 600 | 22 | 20 | 38 | 15 | Healthy | Pack photos (17 Dec 2026) — 250g pack in shell, pistachios 99%, salt. Per 100g: Energy 2512kJ/600kcal, Fat 38g (saturates 5.4g), Carbohydrate 20g (sugars 6.4g), Fibre 15g, Protein 22g, Salt 0.9g. Values are for the edible kernels; if weighed in shell, kernels are roughly half the in-shell weight. |
 | Grape Tree Pitted Dried Prunes | per 100g | 149 | 2.3 | 37 | 0.3 | 5.2 | Healthy | Pack photos (17 Dec 2026) — 250g pack, pitted dried prunes 99%, sunflower oil, potassium sorbate. Per 100g: Energy 633kJ/149kcal, Fat 0.3g (saturates 0g), Carbohydrate 37g (sugars 37g), Fibre 5.2g, Protein 2.3g, Salt 0g. Label figures match UK ready-to-eat semi-dried prune values; macros imply ~170 kcal by simple Atwater factors, so this is a documented checker exception recorded as printed. |
 
+
 ## Reference weights (do not eat these)
 
 - Snack bowl: small round brown bowl, internal diameter 10 cm, empty weight 157g. (Paul)
