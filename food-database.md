@@ -105,6 +105,8 @@ Zoe's rules (from Zoe's food database, merged 29 Nov 2026): Zoe eats small porti
 | Grape Tree Pitted Dried Prunes | per 100g | 149 | 2.3 | 37 | 0.3 | 5.2 | Healthy | Pack photos (17 Dec 2026) — 250g pack, pitted dried prunes 99%, sunflower oil, potassium sorbate. Per 100g: Energy 633kJ/149kcal, Fat 0.3g (saturates 0g), Carbohydrate 37g (sugars 37g), Fibre 5.2g, Protein 2.3g, Salt 0g. Label figures match UK ready-to-eat semi-dried prune values; macros imply ~170 kcal by simple Atwater factors, so this is a documented checker exception recorded as printed. |
 
 
+| Terry's Chocolate Mint | per 100g | 524 | 5.8 | 59 | 29 | 2.4 | Unhealthy | Pack photos (18 Dec 2026) — 145g ball, 5 x 4 segments; per segment ~7.25g, ~38 kcal. Per 100g: Energy 2188kJ/524kcal, Fat 29g (saturates 17g), Carbohydrate 59g (sugars 59g), Fibre 2.4g, Protein 5.8g, Salt 0.27g. |
+
 ## Reference weights (do not eat these)
 
 - Snack bowl: small round brown bowl, internal diameter 10 cm, empty weight 157g. (Paul)
